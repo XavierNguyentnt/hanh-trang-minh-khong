@@ -1,0 +1,60 @@
+html,
+body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#map {
+  position: fixed;
+  inset: 0;
+}
+
+.map-view-control {
+  font-family:
+    system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    Helvetica,
+    Arial,
+    "Apple Color Emoji",
+    "Segoe UI Emoji";
+  margin: 12px;
+  display: flex;
+  gap: 10px;
+  pointer-events: auto;
+}
+
+.map-view-control__group {
+  display: flex;
+  background: #ffffff;
+  border: 1px solid rgba(17, 24, 39, 0.14);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.06),
+    0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.map-view-control button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 8px 10px;
+  font-size: 13px;
+  line-height: 1;
+  color: #111827;
+  cursor: pointer;
+}
+
+.map-view-control button:hover {
+  background: rgba(17, 24, 39, 0.06);
+}
+
+.map-view-control button.is-active {
+  background: rgba(37, 99, 235, 0.12);
+  color: #1d4ed8;
+  font-weight: 600;
+}
